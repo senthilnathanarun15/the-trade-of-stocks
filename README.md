@@ -1,5 +1,6 @@
 # the-trade-of-stocks
 this is a web app powered by streamlit and me . this uses ai to check and analyse the stock you chose , create charts , multi-stock comparison , ect 
+THE LINK = [https://the-trade-of-stocks.streamlit.app/]
 # how to use it 
 you can you the single stock and multi sock anlaysis tabs . 
 # single sock analysis
